@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-YtGraphqlApplication<yt-graphql>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "com.yt.graphql.yt_graphql.YtGraphqlApplication",
+            "projectName": "yt-graphql",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
